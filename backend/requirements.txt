@@ -1,0 +1,13 @@
+streamlit
+nltk
+langdetect
+scikit-learn
+indic-transliteration
+pandas
+matplotlib
+vaderSentiment
+deep-translator
+
+fastapi
+uvicorn
+pydantic
