@@ -11,7 +11,7 @@ import {
 } from 'recharts';
 import { motion, AnimatePresence } from 'framer-motion';
 
-const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:8000';
+const API_BASE_URL = import.meta.env.VITE_API_URL || 'https://indic-smart-text-analyzer-production.up.railway.app';
 
 const languages = [
   { code: 'hi', name: 'Hindi', script: 'Devanagari', flag: '🇮🇳' },
